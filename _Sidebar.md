@@ -22,4 +22,4 @@
 - [1주차(목) - PR 템플릿 적용 ⚙️]()
 
 ## 스크럼 기록
-- [2주차(월)]()
+- [2주차(월)](https://github.com/taco-official/klkl/wiki/2%EC%A3%BC%EC%B0%A8(%EC%9B%94)-%E2%80%90-%EC%8A%A4%ED%81%AC%EB%9F%BC)
