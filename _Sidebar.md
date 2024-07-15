@@ -9,7 +9,7 @@
 - [[BE] 1주차(금) - 개발 환경 세팅](https://github.com/taco-official/klkl/wiki/%5BBE%5D-1%EC%A3%BC%EC%B0%A8(%EA%B8%88)-%E2%80%90-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
 
 ## [상정] 개발 기록
-- [🍊 24_07_12 오늘의 시](https://github.com/taco-official/klkl/wiki/%F0%9F%8D%8A-24_07_12-%EC%98%A4%EB%8A%98%EC%9D%98-%EC%8B%9C)
+- [🍊 이런 시 - 이상](https://sayoon-mandarine.github.io/%EC%9D%B4%EB%9F%B0-%EC%8B%9C-%EC%9D%B4%EC%83%81.html)
 
 ## [영성] 개발 기록
 
