@@ -15,3 +15,7 @@
 
 ## [윤주] 개발 기록
 - [1주차(목) - PR 템플릿 적용 ⚙️](https://github.com/taco-official/klkl-server/wiki/1%EC%A3%BC%EC%B0%A8(%EB%AA%A9)-%E2%80%90-PR-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%A0%81%EC%9A%A9-%E2%9A%99%EF%B8%8F)
+
+## [상정] 개발 기록
+
+## [영성] 개발 기록
