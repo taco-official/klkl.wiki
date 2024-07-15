@@ -2,6 +2,7 @@
 - [Home](https://github.com/taco-official/klkl/wiki)
 
 ## 학습 기록
+- [🦭 [윤주] 나의 수영 기록](https://hamma-cediary.tistory.com/9)
 
 ## 공통 개발 기록
 - [FE] 1주차 - 개발 환경 세팅
