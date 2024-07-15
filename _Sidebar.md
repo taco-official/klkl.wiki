@@ -1,8 +1,9 @@
 ## 소개
 - [Home](https://github.com/taco-official/klkl/wiki)
 
-## 학습 기록
+## 개인 기록
 - [🦭 [윤주] 나의 수영 기록](https://hamma-cediary.tistory.com/9)
+- [🍊 [상정] 이런 시 - 이상](https://sayoon-mandarine.github.io/%EC%9D%B4%EB%9F%B0-%EC%8B%9C-%EC%9D%B4%EC%83%81.html)
 
 ## 공통 개발 기록
 - [FE] 1주차 - 개발 환경 세팅
