@@ -6,7 +6,7 @@
 - github action 적용
 
 ## 깃 커밋 메시지 템플릿 적용
-[Git commit message template 적용](https://github.com/taco-official/klkl-server/wiki/1%EC%A3%BC%EC%B0%A8(%EB%AA%A9)-%E2%80%90-Git-commit-message-template-%EC%A0%81%EC%9A%A9-%F0%9F%93%9D)
+[Git commit message template 적용](https://github.com/taco-official/klkl/wiki/1%EC%A3%BC%EC%B0%A8(%EB%AA%A9)-%E2%80%90-Git-commit-message-template-%EC%A0%81%EC%9A%A9-%F0%9F%93%9D)
 
 ## GitHub Actions 적용
 `github Actions`을 사용하여 통합시 테스트를 실행합니다.
