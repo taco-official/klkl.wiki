@@ -19,7 +19,7 @@
 ## [영민] 개발 기록
 
 ## [윤주] 개발 기록
-- [1주차(목) - PR 템플릿 적용 ⚙️]()
+- [1주차(목) - PR 템플릿 적용 ⚙️](https://github.com/taco-official/klkl/wiki/1%EC%A3%BC%EC%B0%A8(%EB%AA%A9)-%E2%80%90-PR-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%A0%81%EC%9A%A9-%E2%9A%99%EF%B8%8F)
 
 ## 스크럼 기록
 - [2주차(월)](https://github.com/taco-official/klkl/wiki/2%EC%A3%BC%EC%B0%A8(%EC%9B%94)-%E2%80%90-%EC%8A%A4%ED%81%AC%EB%9F%BC)
