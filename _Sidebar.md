@@ -25,3 +25,4 @@
 
 ## 스크럼 기록
 - [2주차(월)](https://github.com/taco-official/klkl/wiki/2%EC%A3%BC%EC%B0%A8(%EC%9B%94)-%E2%80%90-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2주차(화)](https://github.com/taco-official/klkl/wiki/2%EC%A3%BC%EC%B0%A8(%ED%99%94)-%E2%80%90-%EC%8A%A4%ED%81%AC%EB%9F%BC)
