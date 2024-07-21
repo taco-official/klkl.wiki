@@ -18,9 +18,9 @@ CSS 속성을 설정할 때 JS 함수를 사용하여 동적으로 값을 계산
 
 <br>
 
-## 예시
+## 결과
 
-`selected` state에 따라 색상을 변경해보자.
+`selected` state에 따라 색상을 변경하도록 했다.
 ``` javascript
 const StyledField = styled.div`
   padding: 0.3rem 0.35rem 0.25rem 0.35rem;
