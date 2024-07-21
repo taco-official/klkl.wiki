@@ -10,7 +10,7 @@ styled-components는 스타일이 적용된 컴포넌트를 생성한다.
 
 <br>
 
-  ### 함수 인터폴레이션 (function interpolation)
+### 함수 인터폴레이션 (function interpolation)
 
 styled-components는 CSS-in-JS 라이브러리 중 하나이므로 JS 함수를 사용할 수 있다.
 
