@@ -1,0 +1,58 @@
+## 기본 개념
+
+styled-components는 스타일이 적용된 컴포넌트를 생성한다.
+
+따라서 컴포넌트의 props와 state에 따라 동적으로 스타일링하는 것이 가능하다.
+
+### 함수 인터폴레이션 (function interpolation)
+
+styled-components에서 CSS 속성을 설정할 때 JS 함수를 사용하여 동적으로 값을 계산하고 적용하는 것.
+
+## 예시
+
+---
+
+`selected` state에 따라 색상을 변경해보자.
+``` javascript
+const StyledField = styled.div`
+  padding: 0.3rem 0.35rem 0.25rem 0.35rem;
+  border: ${(props) =>
+    props.$selected ? '0.08rem solid transparent' : '0.08rem solid #2fa7ff'};
+  border-radius: 0.3rem;
+  color: ${(props) => (props.$selected ? 'white' : '#2fa7ff')};
+  background-color: ${(props) => (props.$selected ? '#2fa7ff' : 'white')};
+  (중략)
+`
+```
+
+함수를 분리하여 정의한 후 사용하는 것도 가능하다.
+``` javascript
+const getBackgroundColor = (props) => {
+  if (props.$selected) return '#2fa7ff'
+  return 'white'
+}
+
+const StyledButton = styled.button`
+  background-color: ${getBackgroundColor};
+  (중략)
+`
+```
+## 활용
+
+---
+
+- props 기반 동적 스타일링
+    
+    상위 컴포넌트에서 전달된 데이터를 기반으로 스타일링.
+    
+    여러 타입의 컴포넌트를 렌더링해야 할 때 유용.
+    
+    스타일링 로직의 재사용성이 중요할 때 적합.
+    
+- state 기반 동적 스타일링
+    
+    컴포넌트 내부의 상태 변화에 따라 스타일링.
+    
+    사용자 상호작용에 따라 스타일이 변경되어야 할 때 유용.
+    
+    스타일링 로직이 컴포넌트 내부에서 결정될 때 적합.
