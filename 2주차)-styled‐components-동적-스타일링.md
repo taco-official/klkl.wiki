@@ -60,6 +60,8 @@ const StyledButton = styled.button`
     
     스타일링 로직의 재사용성이 중요할 때 적합.
     
+<br>
+
 - state 기반 동적 스타일링
     
     컴포넌트 내부의 상태 변화에 따라 스타일링.
