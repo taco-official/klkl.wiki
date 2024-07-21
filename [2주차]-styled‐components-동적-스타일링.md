@@ -4,6 +4,8 @@ styled-components는 스타일이 적용된 컴포넌트를 생성한다.
 
 따라서 컴포넌트의 props와 state에 따라 동적으로 스타일링하는 것이 가능하다.
 
+<br>
+
 ### 함수 인터폴레이션 (function interpolation)
 
 styled-components에서 CSS 속성을 설정할 때 JS 함수를 사용하여 동적으로 값을 계산하고 적용하는 것.
