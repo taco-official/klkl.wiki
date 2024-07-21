@@ -2,7 +2,7 @@
 
 컴포넌트를 분리하는 것도 생각해봤지만 변경되는 것에 비해 너무 비효율적인 작업인 것 같아서 styled-components를 믿어보기로 했다.
 
-## 기본 개념
+# 기본 개념
 
 styled-components는 스타일이 적용된 컴포넌트를 생성한다.
 
@@ -10,7 +10,7 @@ styled-components는 스타일이 적용된 컴포넌트를 생성한다.
 
 <br>
 
-### 함수 인터폴레이션 (function interpolation)
+## 함수 인터폴레이션 (function interpolation)
 
 styled-components는 CSS-in-JS 라이브러리 중 하나이므로 JS 함수를 사용할 수 있다.
 
@@ -18,7 +18,7 @@ CSS 속성을 설정할 때 JS 함수를 사용하여 동적으로 값을 계산
 
 <br>
 
-### 활용
+## 활용
 
 - props 기반 동적 스타일링
     
@@ -40,7 +40,7 @@ CSS 속성을 설정할 때 JS 함수를 사용하여 동적으로 값을 계산
 
 <br>
 
-## 결과
+# 결과
 
 `selected` state에 따라 색상을 변경하도록 했다.
 ``` javascript
