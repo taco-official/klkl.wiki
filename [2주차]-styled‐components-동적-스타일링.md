@@ -31,7 +31,7 @@ const StyledField = styled.div`
 
 <br>
 
-함수를 분리하여 정의한 후 사용하는 것도 가능하다.
+함수를 분리하여 사용하는 것도 역시 가능하다.
 ``` javascript
 const getBackgroundColor = (props) => {
   if (props.$selected) return '#2fa7ff'
