@@ -11,7 +11,7 @@
 - [[BE] 1주차(금) - 개발 환경 세팅](https://github.com/taco-official/klkl/wiki/%5BBE%5D-1%EC%A3%BC%EC%B0%A8(%EA%B8%88)-%E2%80%90-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
 
 ## [상정] 개발 기록
-- [🍊[React] 1. transient prop은 성능에 영향을 미칠까?](https://github.com/taco-official/klkl/wiki)
+- [[React] 1. transient prop은 성능에 영향을 미칠까?](https://github.com/taco-official/klkl/wiki)
 
 ## [영성] 개발 기록
 
