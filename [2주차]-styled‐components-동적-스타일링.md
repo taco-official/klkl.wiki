@@ -10,8 +10,6 @@ styled-components에서 CSS 속성을 설정할 때 JS 함수를 사용하여 �
 
 ## 예시
 
----
-
 `selected` state에 따라 색상을 변경해보자.
 ``` javascript
 const StyledField = styled.div`
