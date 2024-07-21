@@ -1,4 +1,4 @@
-## 기본 개념
+# 기본 개념
 
 styled-components는 스타일이 적용된 컴포넌트를 생성한다.
 
@@ -27,6 +27,8 @@ const StyledField = styled.div`
 `
 ```
 
+<br>
+
 함수를 분리하여 정의한 후 사용하는 것도 가능하다.
 ``` javascript
 const getBackgroundColor = (props) => {
@@ -39,9 +41,11 @@ const StyledButton = styled.button`
   (중략)
 `
 ```
+
+<br>
+
 ## 활용
 
----
 
 - props 기반 동적 스타일링
     
