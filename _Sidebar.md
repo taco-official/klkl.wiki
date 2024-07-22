@@ -13,7 +13,7 @@
 - [[React] 1. transient prop은 성능에 영향을 미칠까?](https://github.com/taco-official/klkl/wiki/%F0%9F%8D%8A%5BReact%5D-1.-transient-prop%EC%9D%80-%EC%84%B1%EB%8A%A5%EC%97%90-%EC%98%81%ED%96%A5%EC%9D%84-%EB%AF%B8%EC%B9%A0%EA%B9%8C%3F)
 
 ## [영성] 개발 기록
-
+- [2주차 styled‐components 동적 스타일링](https://github.com/taco-official/klkl/wiki/2%EC%A3%BC%EC%B0%A8-styled%E2%80%90components-%EB%8F%99%EC%A0%81-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81)
 ## [상화] 개발 기록
 - [1주차(목) ‐ Git commit message template 적용 📝](https://github.com/taco-official/klkl/wiki/1%EC%A3%BC%EC%B0%A8(%EB%AA%A9)-%E2%80%90-Git-commit-message-template-%EC%A0%81%EC%9A%A9-%F0%9F%93%9D)
 ## [지훈] 개발 기록
