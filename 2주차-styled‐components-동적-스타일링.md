@@ -2,7 +2,7 @@
 
 # 개요
 
-리뷰 피드 페이지에 사용될 버튼을 만들다보니 선택 여부에 따라 버튼의 색상을 다르게 할 필요가 생겼다.
+피드 페이지에 사용될 버튼을 만들다보니 선택 여부에 따라 버튼의 색상을 다르게 할 필요가 생겼다.
 
 컴포넌트를 분리하는 것도 생각해봤지만 변경되는 것에 비해 너무 비효율적인 작업인 것 같아서 styled-components를 믿어보기로 했다.
 
@@ -10,7 +10,7 @@
 
 # 기본 개념
 
-styled-components는 스타일이 적용된 **컴포넌트를 생성**한다.
+styled-components는 스타일이 적용된 "**컴포넌트를 생성**"한다.
 
 따라서 여타 컴포넌트와 마찬가지로 props로 전달받은 값을 활용할 수 있다.
 
@@ -28,9 +28,9 @@ styled-components는 CSS-in-JS 라이브러리로, JS 템플릿 리터럴을 활
 
 ## props 기반과 state 기반의 활용
 
-보통의 경우 props 또는 state를 styled props로 활용하게 될 것이다.
+보통의 경우 props 또는 state를 styled props로 전달하여 활용하게 될 것이다.
 
-둘을 활용하는 상황에는 어떤 차이가 있을까?
+둘 사이에는 어떤 차이가 있을까?
 
 <br>
 
@@ -60,7 +60,7 @@ props는 컴포넌트 외부로부터 전달된 값에 의존적이고 state는 
 
 # 적용
 
-필드가 선택됨에 따라 값이 변경될 `selected` state에 따라 색상을 변경하도록 했다.
+필드의 선택 여부에 따라 값이 변경될 `selected` state를 기반으로 색상을 변경하도록 했다.
 ``` javascript
 const StyledField = styled.div`
   padding: 0.3rem 0.35rem 0.25rem 0.35rem;
@@ -71,11 +71,33 @@ const StyledField = styled.div`
   background-color: ${(props) => (props.$selected ? '#2fa7ff' : 'white')};
   (중략)
 `
+
+function SelectionField({ text = '도쿄' }) {
+  const [selected, setSelected] = useState(false)
+  const handleSelect = useCallback(() => {
+    setSelected((current) => !current)
+  }, [])
+
+  return (
+    <StyledField
+      onClick={selected ? null : handleSelect}
+      $selected={selected}
+    >
+      <span>{text}</span>
+      {selected ? (
+        <CloseIcon
+          size="0.8rem"
+          onClick={handleSelect}
+        />
+      ) : null}
+    </StyledField>
+  )
+}
 ```
 
 <br>
 
-함수를 분리하여 사용하는 것도 역시 가능하다.
+함수를 분리하는 것도 역시 가능하다.
 ``` javascript
 const getBackgroundColor = (props) => {
   if (props.$selected) return '#2fa7ff'
@@ -88,8 +110,10 @@ const StyledButton = styled.button`
 `
 ```
 
-결과적으로 상위 컴포넌트와 관계없이 자체적으로 값이 변경될 것이기 때문에 state 기반의 동적 스타일을 적용하였다.
+<br>
 
-하지만 스타일에 props로 전달한다는 것은 동일하므로 스타일 내부에서 작성되는 내용 및 문법은 다를 것이 없다.
+상위 컴포넌트와 관계없이 상호작용에 따라 스타일이 변경될 것이기 때문에 state 기반의 동적 스타일을 적용하였다.
 
-다만 상황에 따라 컴포넌트에서 해당 변수를 props로 받을지 state로 관리할 지만 결정하면 되겠다.
+하지만 스타일에 props로 전달한다는 점은 props 기반이든 state 기반이든 동일하므로 스타일 내부에서 작성되는 내용과 문법은 다를 것이 없다.
+
+다만, 상황에 따라 컴포넌트에서 해당 변수를 props로 받을지 state로 관리할 지만 결정하면 되겠다.
