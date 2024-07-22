@@ -5,7 +5,7 @@
 - [🦭 [윤주] 나의 수영 기록](https://hamma-cediary.tistory.com/9)
 - [🌸 [상화] 스프링에서 일관된 예외 처리와 에러 응답 구현하기](https://idealflower.tistory.com/entry/%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EC%9D%BC%EA%B4%80%EB%90%9C-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC%EC%99%80-%EC%97%90%EB%9F%AC-%EC%9D%91%EB%8B%B5-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 - [⛹🏻‍♂️ [영민] DTO, DAO, VO, Entity는 무엇인가?](https://velog.io/@min3m/Spring-Boot-DTO-DAO-VO-ENTITY-%EB%8F%84%EB%8C%80%EC%B2%B4-%EB%AD%94%EB%8D%B0)
-- [🐬 [지훈] Github Actions으로 테스트 코드 세팅하기](https://velog.io/@jeelee/Github-Actions%EB%A1%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
+- [🐬 [지훈] Github Actions로 테스트 코드 세팅하기](https://velog.io/@jeelee/Github-Actions%EB%A1%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
 
 ## 공통 개발 기록
 - [FE] 1주차 - 개발 환경 세팅
