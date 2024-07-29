@@ -22,6 +22,8 @@ $ n lts
 $ npx create-react-app klkl
 ```
 
+<br>
+
 # 개발에 필요한 패키지 설치
 
 ## 협업 툴
