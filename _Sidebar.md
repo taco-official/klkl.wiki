@@ -21,6 +21,7 @@
 ## [상화] 개발 기록
 - [1주차(목) - Git commit message template 적용 📝](https://github.com/taco-official/klkl/wiki/1%EC%A3%BC%EC%B0%A8(%EB%AA%A9)-%E2%80%90-Git-commit-message-template-%EC%A0%81%EC%9A%A9-%F0%9F%93%9D)
 - [2주차(금) - Region, Country API 개발](https://github.com/taco-official/klkl/wiki/2%EC%A3%BC%EC%B0%A8(%EA%B8%88)-%E2%80%90-Region,-Country-api-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+- [3주차(금) - 지역, 국가, 도시, 통화 API 개발 완료](https://github.com/taco-official/klkl/wiki/3%EC%A3%BC%EC%B0%A8(%EA%B8%88)--%E2%80%90-%EC%A7%80%EC%97%AD,-%EA%B5%AD%EA%B0%80,-%EB%8F%84%EC%8B%9C,-%ED%86%B5%ED%99%94-API-%EA%B0%9C%EB%B0%9C-%EC%99%84%EB%A3%8C)
 ## [지훈] 개발 기록
 
 ## [영민] 개발 기록
