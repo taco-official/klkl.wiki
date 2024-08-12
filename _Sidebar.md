@@ -27,6 +27,7 @@
 
 ## [영민] 개발 기록
 [🌱[Spring boot] 개발 기록 : 2주차](https://github.com/taco-official/klkl/wiki/%F0%9F%8C%B1%5BSpring-boot%5D-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-:-2%EC%A3%BC%EC%B0%A8)
+[[🌱[Spring boot] 개발 기록 : 4주차]https://github.com/taco-official/klkl/wiki/%F0%9F%8C%B1%5BSpring-boot%5D-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-:-4%EC%A3%BC%EC%B0%A8]
 ## [윤주] 개발 기록
 
 ## 스크럼 기록
